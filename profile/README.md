@@ -10,6 +10,8 @@
 <p align="center">Transcripts, speakers, summaries and tasks, on your own hardware or with the cloud APIs you choose.</p>
 
 <p align="center">
+  <a href="https://texzel.com">Website</a> &nbsp;&nbsp;
+  <a href="https://texzel.com/docs/">Docs</a> &nbsp;&nbsp;
   <a href="https://github.com/Texzel/texzel-extensions#extensions">Extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/Texzel/texzel-ext#readme">Extension SDK</a> &nbsp;&nbsp;
   <a href="https://github.com/Texzel/texzel-ms#readme">Model stack</a>
