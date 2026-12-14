@@ -47,6 +47,7 @@ To build your own, use the [Python SDK](https://github.com/Texzel/texzel-ext) an
 | [texzel-ms](https://github.com/Texzel/texzel-ms) | The model stack: speech, speakers, translation and text models on one GPU |
 | [texzel-sr](https://github.com/Texzel/texzel-sr) | The speech router: one speech-to-text API in front of several models |
 | [texzel-trl](https://github.com/Texzel/texzel-trl) | Puts Tamil that a model wrote in another script back in Tamil script |
+| [texzel-fw](https://github.com/Texzel/texzel-fw) | The firmware for wearable recorders. Tested on a computer, not on real recorders yet |
 | [texzel-proto](https://github.com/Texzel/texzel-proto) | The protocol between a recorder, a phone and the server |
 | [texzel-updates](https://github.com/Texzel/texzel-updates), [texzel-updater](https://github.com/Texzel/texzel-updater) | Signed updates, with The Update Framework (TUF) |
 
