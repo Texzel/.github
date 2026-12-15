@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://texzel.com">Website</a> &nbsp;&nbsp;
+  <a href="https://texzel.com/demo/">Demo</a> &nbsp;&nbsp;
   <a href="https://texzel.com/docs/">Docs</a> &nbsp;&nbsp;
   <a href="https://github.com/Texzel/texzel-extensions#extensions">Extensions</a> &nbsp;&nbsp;
   <a href="https://github.com/Texzel/texzel-ext#readme">Extension SDK</a> &nbsp;&nbsp;
@@ -18,7 +19,10 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Texzel/.github/main/profile/app.png" alt="A recording in Texzel: the summary, key points and tasks on the left, and the transcript with speaker names, languages and a translation on the right" width="100%">
+  <a href="https://texzel.com/demo/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Texzel/.github/main/profile/app-dark.webp">
+    <img src="https://raw.githubusercontent.com/Texzel/.github/main/profile/app-light.webp" alt="A recording in Texzel: the summary, key points and tasks on the left, and the transcript with speaker names, languages and a translation on the right" width="100%">
+  </picture></a>
 </p>
 
 ## What it does
@@ -36,6 +40,19 @@
 13 official [extensions](https://github.com/Texzel/texzel-extensions#extensions): CalDAV, Finlynq, Gitea, Mattermost, Microsoft, n8n, NocoDB, Notifications, Obsidian, Todoist, Vikunja, Webhooks and WordPress. Each one shows what it can read and which servers it reaches before you install it.
 
 To build your own, use the [Python SDK](https://github.com/Texzel/texzel-ext) and the [repo template](https://github.com/Texzel/texzel-ext-repo-template).
+
+## Recorders
+
+Texzel firmware for these four is in development. You can also record with an Android phone or a Linux desktop, or import audio files.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="https://texzel.com/devices/omi-cv1/"><img alt="Omi CV1" src="https://raw.githubusercontent.com/Texzel/texzel-fw/main/docs/devices/omi-cv1.jpg"></a><br>Omi CV1</td>
+    <td align="center" width="25%"><a href="https://texzel.com/devices/omi-devkit-2/"><img alt="Omi DevKit 2" src="https://raw.githubusercontent.com/Texzel/texzel-fw/main/docs/devices/omi-devkit-2.jpg"></a><br>Omi DevKit 2</td>
+    <td align="center" width="25%"><a href="https://texzel.com/devices/respeaker-clip/"><img alt="reSpeaker Clip" src="https://raw.githubusercontent.com/Texzel/texzel-fw/main/docs/devices/respeaker-clip.jpg"></a><br>reSpeaker Clip</td>
+    <td align="center" width="25%"><a href="https://texzel.com/devices/xiao-esp32s3-sense/"><img alt="XIAO ESP32S3 Sense" src="https://raw.githubusercontent.com/Texzel/texzel-fw/main/docs/devices/xiao-esp32s3-sense.jpg"></a><br>XIAO ESP32S3 Sense</td>
+  </tr>
+</table>
 
 ## Repositories
 
